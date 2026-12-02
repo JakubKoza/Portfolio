@@ -17,6 +17,10 @@ html[b-ois3x2fd0s] {
     transition: transform 0.2s ease, opacity 0.2s ease !important;
 }
 
+[b-ois3x2fd0s] .buttonzakladki:hover {
+    transform: scale(1.05);
+}
+
 [b-ois3x2fd0s] .buttongithub {
     padding: 10px 30px !important;
     font-size: 12px !important;
@@ -26,14 +30,20 @@ html[b-ois3x2fd0s] {
     border-color: #93866e !important;
     transition: all 0.2s ease !important;
 }
+[b-ois3x2fd0s] .buttongithub:hover {
+    transform: scale(1.05);
+}
 [b-ois3x2fd0s] .buttoncv {
     padding: 36px 56px !important;
     font-size: 24px !important;
     font-weight: 200 !important;
-    border-radius: 9999px !important;
+    border-radius: 9999px;
     color: #93866e !important;
     border-color: #93866e !important;
     transition: all 0.2s ease !important;
+}
+[b-ois3x2fd0s] .buttoncv:hover {
+    transform:scale(1.02);
 }
 
 
@@ -94,21 +104,20 @@ html[b-ois3x2fd0s] {
     align-content: center;
 }
     .icons a[b-ois3x2fd0s] {
-        color: white !important;
+        color: white;
         text-decoration: none;
-        transition: all 0.2s ease;
+        transition: transform 0.2s ease;
         display: inline-block;
+    }
 
-        .icons a:hover {
-            transform: scale(1.2);
-            filter: drop-shadow(0px 0px 3px rgba(255, 255, 255, 0.5));
-        }
+    .icons a:hover[b-ois3x2fd0s] {
+        transform: scale(1.15);
     }
 
 
 .scroll-down[b-ois3x2fd0s] {
     position: absolute; 
-    bottom: 40px;
+    bottom: 75px;
     left: 50%;
     transform: translateX(-50%); 
     text-decoration: none;
@@ -117,6 +126,7 @@ html[b-ois3x2fd0s] {
     cursor: pointer;
     transition: color 0.3s ease;
     animation: bounce-b-ois3x2fd0s 2.5s infinite;
+    
 }
 
     .scroll-down:hover[b-ois3x2fd0s] {
@@ -153,6 +163,7 @@ html[b-ois3x2fd0s] {
     position: relative;
 }
 
+/* ---*/
 .about[b-ois3x2fd0s], .projects[b-ois3x2fd0s] {
     background-color: black;
     color: white;
@@ -183,6 +194,7 @@ html[b-ois3x2fd0s] {
     color: dimgrey;
 }
 
+/* --- */
 
 .educations[b-ois3x2fd0s] {
     background-color: black;
@@ -197,17 +209,14 @@ html[b-ois3x2fd0s] {
     max-width: 1200px;
     margin: 0 auto;
 }
-
 .edu_left[b-ois3x2fd0s] {
     grid-column: 1;
 }
-
 .edu_left h3[b-ois3x2fd0s] {
     font-weight: 500;
     font-size: 50px;
     color: white;
 }
-
 .edu_right[b-ois3x2fd0s] {
     grid-column: 2;
     text-align: center;
@@ -237,6 +246,7 @@ html[b-ois3x2fd0s] {
 
 
 
+/* --- */
 
 .projects h3[b-ois3x2fd0s], .skills h3[b-ois3x2fd0s] {
     font-weight: 500;
@@ -254,8 +264,6 @@ html[b-ois3x2fd0s] {
     justify-content: center;
     padding: 0px 0px 40px 0px;
 }
-
-/* Wygląd pojedynczego prostokąta (karty) */
 .project-card[b-ois3x2fd0s] {
     border: 2px solid rgba(255, 255, 255, 0.1);
     border-radius: 16px;
@@ -267,14 +275,12 @@ html[b-ois3x2fd0s] {
     text-align: left;
     transition: border-color ease;
 }
-
     .project-card:hover[b-ois3x2fd0s] {
         border-color: #93866e;
     }
-
     .project-card h4[b-ois3x2fd0s] {
-        align-items: center; /* Gwarantuje idealne wyrównanie w pionie */
-        gap: 15px; /* Odstęp między tytułem a znaczkiem */
+        align-items: center; 
+        gap: 15px; 
         font-size: 28px;
         font-weight: 200;
         color: white;
@@ -291,45 +297,34 @@ html[b-ois3x2fd0s] {
         color: dimgray;
         line-height: 1.6;
         margin: 0 0 30px 0;
-        flex-grow: 1; /* Pycha przycisk GitHuba zawsze na sam dół karty, nawet jak teksty mają różną długość */
+        flex-grow: 1; 
     }
 
-
-
-
-
-
+/* --- */
 
 .skills[b-ois3x2fd0s] {
     padding: 40px 30px;
     max-width: 1200px;
     margin: 0 auto;
 }
-
-
 .cv-download[b-ois3x2fd0s] {
     display: flex;
     justify-content: center;
-    margin-bottom: 60px;
+    margin-bottom: 30px;
 }
-
-
 .skills-grid[b-ois3x2fd0s] {
     display: grid;
     grid-template-columns: 1fr 1fr; 
     gap: 30px;
 }
-
 .skill-card[b-ois3x2fd0s] {
     border: 2px solid rgba(255, 255, 255, 0.1);
     border-radius: 16px;
     padding: 40px 30px;
 }
-
     .skill-card:hover[b-ois3x2fd0s] {
         border-color: #93866e;
     }
-
     .skill-card h4[b-ois3x2fd0s] {
         display: flex;
         align-items: center;
@@ -345,14 +340,12 @@ html[b-ois3x2fd0s] {
     gap: 16px;
 
 }
-
     .tech-stack-large p[b-ois3x2fd0s] {
         font-size: 14px;
         border: 2px solid #93866e;
         padding: 8px 16px;
         border-radius: 16px;
     }
-
 
 
 .cert-list[b-ois3x2fd0s] {
